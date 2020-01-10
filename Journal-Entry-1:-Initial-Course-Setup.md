@@ -1,4 +1,9 @@
 ## Objective
+To complete the assigned initial course setup, which involves creating a repository, setting up my journal, and installing Docker.
+Time estimated: 4 h
+Time taken: 6 h
+Date started: 08/01/2020
+Date completed: 09/01/2020
 
 ## Progress
 ### Plagiarism Unit
