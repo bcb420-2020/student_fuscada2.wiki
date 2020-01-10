@@ -12,7 +12,9 @@ Date completed: 09/01/2020
 ## Progress
 ### Plagiarism Unit
 * Like BCB410, first journal entry should include Dr. Steipe's plagiarism unit
-*
+* Read through the section of the course notes about plagiarism found here: https://bcb420-2020.github.io/General_course_prep/plagiarism.html
+* Already familiar with this material since it was the subject of my first journal entry for BCB410
+* Conclusion: properly attribute all ideas that aren't my own, including code snippets taken from the Internet
 
 ### Setting up course repository
 
