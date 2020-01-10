@@ -41,3 +41,7 @@ Date completed: 09/01/2020
 
 
 ## Conclusion and outlook
+* My repo is up and I'm able to push changes to it, along with edit the wiki
+* Docker it set up, so I can start using it when I work through future course material
+* Now know how to create and format journal entries
+* Next steps: go through the course material on the main course page (Basic course prep, R basics, and Bioinformatics basics), and start looking for a GEO dataset to use for this course
