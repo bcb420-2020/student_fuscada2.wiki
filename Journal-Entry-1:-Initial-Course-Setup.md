@@ -3,7 +3,7 @@ To complete the assigned initial course setup, which involves creating a reposit
 
 Time estimated: 4 h
 
-Time taken: 6 h
+Time taken: 5 h
 
 Date started: 08/01/2020
 
