@@ -11,7 +11,7 @@
 
 
 ## Journal Entries
-
+1. [Journal Entry 1: Initial Course Setup](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-1:-Initial-Course-Setup)
 
 ## Insights
 
