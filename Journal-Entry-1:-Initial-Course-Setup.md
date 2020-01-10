@@ -29,7 +29,7 @@ Date completed: 09/01/2020
 
 ### Docker setup
 * Tried installing Docker for Windows using the provided link (https://www.docker.com/products/docker-desktop), but couldn't get installation to work since Docker isn't compatible with my version of Windows 10
-* After doing some searching, I found Docker Toolbox on Windows (https://docs.docker.com/toolbox/toolbox_install_windows/), which I managed to install using the supplied settings
+* After doing some searching, I found Docker Toolbox on Windows (https://docs.docker.com/toolbox/toolbox_install_windows/), which I managed to install using the supplied instructions
 * To figure out some of the basics of using Docker and creating images and containers, I followed along with the beginning of the Docker tutorial here: https://docker-curriculum.com/
 * Downloaded the Dockerfile from the course repository (https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile) and put it in a directory on my laptop called "BCB420 Docker File"
 * To run Docker, open the Kitematic application and go to "Docker CLI" (bottom-left corner of screen)
