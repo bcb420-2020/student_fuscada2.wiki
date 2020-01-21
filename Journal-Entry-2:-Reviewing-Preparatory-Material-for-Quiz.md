@@ -22,7 +22,7 @@ Date completed: 20/01/2020
 
 ## Conclusion
 * I already knew basic R and introductory bioinformatics, so a lot of this was review for me
-* I refreshed my memory on how to make and operate on matrices, since this is one of the topics I had difficulty with on the practice quiz - format to subset matrices (and dataframes) is [rows, columns], and when matrices are made from a vector, first column 1 is entirely filled with (nrows) objects, then column 2 with (nrows) objects, and so on
+* I refreshed my memory on how to make and operate on matrices, since this is one of the topics I had difficulty with on the practice quiz - format to subset matrices (and dataframes) is [rows, columns], and when matrices are made from a vector, first column 1 is entirely filled with the first (nrows) objects, then column 2 with the next (nrows) objects, and so on
 * Also focused on subsetting in general since there was a lot of this on the practice quiz - this included stuff I wasn't familiar with like using negative indices to exclude items, and accessing rows/columns using vectors of Boolean values or strings for row/column names
 * Learned about some useful functions that were completely new to me, like `ifelse()`, `all()`, `any()`, and `grep()`
 * Reviewed the difference between &/| and &&/|| since I was confused about this on the practice quiz - &/| are vectorized and what you normally want to use when subsetting R objects; &&/|| short-circuit and what you normally want to use for conditionals in things like `if()` or `while()` statements
