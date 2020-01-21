@@ -11,8 +11,8 @@
 
 
 ## Journal Entries
-1. [Journal Entry 2: Reviewing Preperatory Material for Quiz](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-2:-Reviewing-Preperatory-Material-for-Quiz)
-2. [Journal Entry 1: Initial Course Setup](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-1:-Initial-Course-Setup)
+* [Journal Entry 2: Reviewing Preperatory Material for Quiz](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-2:-Reviewing-Preperatory-Material-for-Quiz)
+* [Journal Entry 1: Initial Course Setup](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-1:-Initial-Course-Setup)
 
 ## Insights
 
