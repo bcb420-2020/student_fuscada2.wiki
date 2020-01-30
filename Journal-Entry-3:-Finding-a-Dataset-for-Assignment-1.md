@@ -1,5 +1,5 @@
 ## Objective
-To find a gene expression dataset on GEO that meets the criteria given in Assignment 1
+To find a gene expression dataset on GEO that meets the criteria given in Assignment 1.
 
 Time estimated: 4 h
 
