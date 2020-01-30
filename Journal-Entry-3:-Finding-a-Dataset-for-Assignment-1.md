@@ -18,7 +18,7 @@ Date completed: 29/01/2020
 * To find a suitable dataset, I went to the GEO website (https://www.ncbi.nlm.nih.gov/geo/) and searched "Toxoplasma gondii"
 * I then filtered the results so that the species was "Homo sapiens" and the study type was "expression profiling by high throughput sequencing"
 * Doing so narrowed down the results to 13 different datasets. I went through these datasets, looking for an experiment that interested me and that appeared to meet all of the criteria for Assignment 1 (e.g. published within the last 5 years, at least 3 replicates per experimental condition)
-* Eventually I settled on this dataset: [Effect of Toxoplasma gondii efector TgIST on global transcriptome of human foreskin fibroblasts (HFFs) upon type I IFN activation](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125066). The identifier for this dataset is GSE125066.
+* Eventually I settled on this dataset from 2019: [Effect of Toxoplasma gondii efector TgIST on global transcriptome of human foreskin fibroblasts (HFFs) upon type I IFN activation](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125066). The identifier for this dataset is GSE125066.
 * I then edited the [Student Wiki](https://github.com/bcb420-2020/Student_Wiki/wiki) to add my name and the above dataset to the Assignment 1 signup table
 * The dataset I chose is associated with the paper found here: https://www.pnas.org/content/116/35/17480. So, I read through this paper in order to get a better idea of the experimental design that generated my dataset.
 
