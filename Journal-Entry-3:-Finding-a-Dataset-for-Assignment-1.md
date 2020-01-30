@@ -24,7 +24,7 @@ Date completed: 29/01/2020
 
 ## Conclusion
 * [My dataset](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125066) comes from human foreskin fibroblast (HFF) cells. There are 6 different experimental treatments: there's expression data from uninfected cells, cells infected with wild-type _T. gondii_, and cells infected with genetically-modified _T. gondii_ that are missing a protein normally secreted during infection. For each of these 3 conditions there's one treatment where the HFF cells are treated with IFN-B (a signalling molecule for activating host defenses), and another treatment without any IFN-B. Each of these 6 treatments has 3 replicates, for a total of 18 different samples
-* For my project, I think I only want to focus on compared the uninfected, untreated HFF cells with the wild-type infected, untreated HFF cells. This comparison would tell me how gene expression normally changes in HFF cells upon _T. gondii_ infection. 
+* For my project, I think I only want to focus on comparing the uninfected, untreated HFF cells with the wild-type infected, untreated HFF cells. This comparison would tell me how gene expression normally changes in HFF cells upon _T. gondii_ infection. 
 * Each of the 18 samples has 2 supplementary files: a "GE" dataset that counts expression for 57,773 human genes, and a "TE" dataset that has count data for 173,446 human transcripts (counting genes with different transcripts multiple times). For my project, I probably want to go with the GE datasets
 * Each GE dataset comes with gene name, gene location, raw counts, normalized counts in both TPM and RPKM, and an Ensembl ID for each gene
 * For my project, I can get just the raw counts for each gene, and then map the Ensembl IDs onto HUGO symbols
