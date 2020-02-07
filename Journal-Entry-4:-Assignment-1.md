@@ -15,7 +15,11 @@ Date completed: 03/02/2020
 * Since I need to hand in this assignment as an R Notebook, I read over [this tutorial of R Notebooks](https://bookdown.org/yihui/rmarkdown/notebook.html), since I had never used them before. I've used R Markdown documents before, so a lot of this was familiar to me
 * Before I figured out how to download my dataset, I went to the [GEO page for it](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125066) to see how everything is structured. There are 6 experimental groups (including the control) done at 3 replicates each, for a total of 18 different samples. I then downloaded the supplementar CSV file and looked at it, to see how this dataset is structured
 * This CSV file has 389 different columns and 57,773 rows (1 for each gene). Each of the 18 replicates has a bunch of columns with a lot of different stats, and among these columns are the raw expression counts for each replicate - these are the columns with "Total exon reads" in their names. Each gene also has a name and an Ensembl ID. This dataset should be good to use for this assignment.
-*
+* I then made an R Notebook using RStudio and started implementing my pipeline. I won't go through all of the details here (since everything I wrote is given and explained in the R Notebook, as part of the assignment), but I can give a general overview of what code I wrote
+* I first wrote code to check if the packages I needed for the pipeline were installed, and to install them if they weren't already. I added to this to check for more packages as I added more packages to my pipeline - by the end, I had it check and install 5 packages (BiocManager, GEOquery, edgeR, biomaRt, and ggplot2).
+* Next, I downloaded my dataset off of GEO using GEOquery, but only after checking to see if I had downloaded it already (downloading it automatically puts it in a directory called "GSE125066" that I can check the existence of). To save time, I didn't download the data if it was already downloaded. 
+* After loading this dataset into R as a dataframe, I set the rownames to be the Ensembl ID of the gene in that row, and filtered the dataset to only keep 19 columns (the raw gene expression counts for each replicate, and the name of the gene in each row). I renamed the 18 gene expression columns to match their names on the GEO page (e.g. UI_UT_RepA, RH_IFNB_RepC)
+* 
 
 
 
