@@ -1,5 +1,6 @@
 ## Objective
-To complete Assignment 1 by downloading my GEO dataset, cleaning it, mapping Ensembl IDs to HUGO symbols, and normalizing
+To complete Assignment 1 by downloading my GEO dataset, cleaning it, mapping Ensembl IDs to HUGO symbols, and normalizing.
+
 Time estimated: 12 h
 
 Time taken: 15 h
