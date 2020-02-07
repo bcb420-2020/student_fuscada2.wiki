@@ -12,6 +12,10 @@ Date completed: 03/02/2020
 ## Progress
 * To start, I read over the requirements for [Assignment 1](https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231) one more time, to get a better understanding of what I need to do
 * I also went through [Lecture 3](https://risserlin.github.io/BCB420-lectures-public/lecture3_expression_analysis.html#1) and [Lecture 4](https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html) again, since these give an overview of the pipeline I neeed to implement
+* Since I need to hand in this assignment as an R Notebook, I read over [this tutorial of R Notebooks](https://bookdown.org/yihui/rmarkdown/notebook.html), since I had never used them before. I've used R Markdown documents before, so a lot of this was familiar to me
+* Before I figured out how to download my dataset, I went to the [GEO page for it](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125066) to see how everything is structured. There are 6 experimental groups (including the control) done at 3 replicates each, for a total of 18 different samples. I then downloaded the supplementar CSV file and looked at it, to see how this dataset is structured
+* This CSV file has 389 different columns and 57,773 rows (1 for each gene). Each of the 18 replicates has a bunch of columns with a lot of different stats, and among these columns are the raw expression counts for each replicate - these are the columns with "Total exon reads" in their names. Each gene also has a name and an Ensembl ID. This dataset should be good to use for this assignment.
+*
 
 
 
