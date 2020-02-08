@@ -11,6 +11,7 @@
 
 
 ## Journal Entries
+* [Journal Entry 5: OrthoDB](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-5:-OrthoDB)
 * [Journal Entry 4: Assignment 1](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-4:-Assignment-1)
 * [Journal Entry 3: Finding a Dataset for Assignment 1](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-3:-Finding-a-Dataset-for-Assignment-1)
 * [Journal Entry 2: Reviewing Preparatory Material for Quiz](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-2:-Reviewing-Preparatory-Material-for-Quiz)
