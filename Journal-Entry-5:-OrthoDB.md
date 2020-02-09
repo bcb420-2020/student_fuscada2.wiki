@@ -10,7 +10,9 @@ Date started: 09/02/2020
 Date completed: 09/02/2020
 
 ## Progress
-* 
+* At the end of this week's lecture, we were given a homework assignment to find an annotation dataset for human genes and record details about this dataset in our journal.
+* First, I looked for an appropriate dataset. Since I'm interested in evolutionary biology, I looked around for datasets that annotated human genes with their orthologues (genes in other species that descend from the same gene in their common ancestor). 
+* After some looking around, I found the [OrthoDB](https://www.orthodb.org/) database. To get a better understanding of this annotation dataset, I read the most recent [paper](https://academic.oup.com/nar/article/47/D1/D807/5160989) associated with this dataset, went through some of the database's [documentation](https://www.orthodb.org/orthodb_userguide.html), and looked up some example human genes in the database to get a sense for what the results look like.
 
 
 
