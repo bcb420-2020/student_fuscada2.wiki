@@ -1,5 +1,5 @@
 ## Objective
-To complete Assignment 1 by downloading my GEO dataset, cleaning it, mapping Ensembl IDs to HUGO symbols, and normalizing.
+To complete the annotation dataset homework described at the end of Lecture 5.
 
 Time estimated: 2 h
 
