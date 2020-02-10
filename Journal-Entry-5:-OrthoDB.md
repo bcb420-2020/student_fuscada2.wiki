@@ -31,7 +31,7 @@ orthologs](https://academic.oup.com/nar/article/36/suppl_1/D271/2507124) in Nucl
    * The main web interface for OrthoDB can be found [here](https://www.orthodb.org/). A number of different files used to make this dataset, such as a FASTA file of all amino acid sequences in the database, or the taxonomy groupings used to group orthologues, can be downloaded from [this page](https://www.orthodb.org/?page=filelist). Data can also be downloaded through OrthoDB's API. 
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 6. What identifiers are associated with these annotations?
-    * Every group of orthologous genes comes with its own accession number within the OrthoDB database. For example, the set of mammalian genes orthologous to the human gene ACBD6 is [162369at40674](https://www.orthodb.org/?query=162369at40674). 
+    * Every group of orthologous genes comes with its own accession number within the OrthoDB database. For example, the set of mammalian genes orthologous to the human gene ACBD6 is [162369at40674](https://www.orthodb.org/?query=162369at40674). Every gene within an orthogroup (e.g. the human version of ACBD6) comes with commonly used sequence identifiers such as UniProt, Ensembl, and RefSeq identifiers, where available.
 
 
 ## Outlook
