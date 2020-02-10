@@ -30,9 +30,10 @@ orthologs](https://academic.oup.com/nar/article/36/suppl_1/D271/2507124) in Nucl
 4. **Where can I find this data? (link to the download web address or ftp site or publication where it can be found)**
    * The main web interface for OrthoDB can be found [here](https://www.orthodb.org/). A number of different files used to make this dataset, such as a FASTA file of all amino acid sequences in the database, or the taxonomy groupings used to group orthologues, can be downloaded from [this page](https://www.orthodb.org/?page=filelist). Data can also be downloaded through OrthoDB's API. 
 5. **How is the data formatted and released? Does it exist in some sort of standard file format?**
+    * Data for each orthologous group of genes is presented as a webpage, but the OrthoDB API can be queried to return annotation details in JSON format. Protein sequences for a group of genes can also be obtained in either FASTA or tab-delimited format. FASTA and tab-delimited files for the entire database can also be downloaded [here](https://www.orthodb.org/?page=filelist). NCBI and UniProt pages for genes also contain links to the respective OrthoDB entry.
 6. **What identifiers are associated with these annotations?**
     * Every group of orthologous genes comes with its own accession number within the OrthoDB database. For example, the set of mammalian genes orthologous to the human gene ACBD6 is [162369at40674](https://www.orthodb.org/?query=162369at40674). Every gene within an orthogroup (e.g. the human version of ACBD6) comes with commonly used sequence identifiers such as UniProt, Ensembl, and RefSeq identifiers, where available.
 
 
 ## Outlook
-
+My next major task for this course is now going to be to complete Assignment 2, where I use my cleaned and normalized dataset from Assignment 1 to detect differentially-expressed genes between my control and test conditions. Since Assigment 2 hasn't been posted yet, there's not much I can do at the moment besides familiarize myself with some useful packages like edgeR.
