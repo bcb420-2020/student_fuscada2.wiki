@@ -11,7 +11,7 @@ Date completed: 09/02/2020
 
 ## Progress
 * At the end of this week's lecture, we were given a homework assignment to find an annotation dataset for human genes and record details about this dataset in our journal.
-* First, I looked for an appropriate dataset. Since I'm interested in evolutionary biology, I looked around for datasets that annotated human genes with their orthologues (genes in other species that descend from the same gene in their common ancestor). 
+* First, I looked for an appropriate dataset. Since I'm interested in evolutionary biology, I looked around for datasets that annotated human genes with their orthologs (genes in other species that descend from the same gene in their common ancestor). 
 * After some looking around, I found the [OrthoDB](https://www.orthodb.org/) database. To get a better understanding of this annotation dataset, I read the most recent [paper](https://academic.oup.com/nar/article/47/D1/D807/5160989) associated with this dataset, went through some of the database's [documentation](https://www.orthodb.org/orthodb_userguide.html), and looked up some example human genes in the database to get a sense for what the results look like.
 * I then went to the [Student Wiki](https://github.com/bcb420-2020/Student_Wiki/wiki) and edited the page with my name, the name of the annotation dataset I selected, and a link to this journal entry.
 * I answered the 6 questions associated with this homework assignment in the section below.
@@ -19,6 +19,7 @@ Date completed: 09/02/2020
 ## Answers to homework questions
 After looking through the [OrthoDB](https://www.orthodb.org/) database, its [associated publication](https://academic.oup.com/nar/article/47/D1/D807/5160989), and its [documentation](https://www.orthodb.org/orthodb_userguide.html), here's some of the information I gathered:
 1. What sort of data is it? What sort of information does it offer us?
+   * OrthoDB organizes over 37 million genes from almost 14,000 different species into groups of orthologs (genes from different species that descended from a common ancestor gene through speciation). Currently, there are over 8.5 million different groups of orthologous genes. For each gene, there are orthogroups encompassing different major clades - for example, a human gene would have a set of orthologs from other primate species, a broader set of orthologs from other mammal species, an even broader set of orthologs from other vertebrate species, and so on.
 2. When and where was it published? Was it published?
    * OrthoDB was originally published in the 2007 paper [OrthoDB: the hierarchical catalog of eukaryotic
 orthologs](https://academic.oup.com/nar/article/36/suppl_1/D271/2507124) in Nucleic Acids Research. The most recent publication for OrthoDB, associated with Version 10 of the database, is the 2018 paper [OrthoDB v10: sampling the diversity of animal, plant, fungal, protist, bacterial and viral genomes for evolutionary and functional annotations of orthologs](https://academic.oup.com/nar/article/47/D1/D807/5160989) in Nucleic Acids Research. 
