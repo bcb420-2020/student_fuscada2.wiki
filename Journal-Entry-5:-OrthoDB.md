@@ -17,11 +17,14 @@ Date completed: 09/02/2020
 * I answered the 6 questions associated with this homework assignment in the section below.
 
 ## Answers to homework questions
-After looking through the [OrthoDB](https://www.orthodb.org/) database, its associated publication, and its documentation, here's some of the information I gathered:
+After looking through the [OrthoDB](https://www.orthodb.org/) database, its [associated publication](https://academic.oup.com/nar/article/47/D1/D807/5160989), and its [documentation](https://www.orthodb.org/orthodb_userguide.html), here's some of the information I gathered:
 1. What sort of data is it? What sort of information does it offer us?
 2. When and where was it published? Was it published?
+   * OrthoDB was originally published in the 2007 paper [OrthoDB: the hierarchical catalog of eukaryotic
+orthologs](https://academic.oup.com/nar/article/36/suppl_1/D271/2507124) in Nucleic Acids Research. The most recent publication for OrthoDB, associated with Version 10 of the database, is the 2018 paper [OrthoDB v10: sampling the diversity of animal, plant, fungal, protist, bacterial and viral genomes for evolutionary and functional annotations of orthologs](https://academic.oup.com/nar/article/47/D1/D807/5160989) in Nucleic Acids Research. 
 3. Is this annotation set updated regularly or is it a static source?
 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+   * The main web interface for OrthoDB can be found [here](https://www.orthodb.org/). A number of different files used to make this dataset, such as a FASTA file of all amino acid sequences in the database, or the taxonomy groupings used to group orthologues, can be downloaded from [this page](https://www.orthodb.org/?page=filelist). Data can also be downloaded through OrthoDB's API. 
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 6. What identifiers are associated with these annotations?
 
