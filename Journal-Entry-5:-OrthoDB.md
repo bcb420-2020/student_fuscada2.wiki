@@ -36,4 +36,4 @@ orthologs](https://academic.oup.com/nar/article/36/suppl_1/D271/2507124) in Nucl
 
 
 ## Outlook
-My next major task for this course is now going to be to complete Assignment 2, where I use my cleaned and normalized dataset from Assignment 1 to detect differentially-expressed genes between my control and test conditions. Since Assigment 2 hasn't been posted yet, there's not much I can do at the moment besides familiarize myself with some useful packages like edgeR.
+My next major task for this course is now going to be to complete Assignment 2, where I use my cleaned and normalized dataset from Assignment 1 to detect differentially-expressed genes between my control and test conditions. Since Assignment 2 hasn't been posted yet, there's not much I can do at the moment besides familiarize myself with some useful packages like edgeR.
