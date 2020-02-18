@@ -10,9 +10,21 @@ Date started: 17/02/2020
 Date completed: 17/02/2020
 
 ## Progress
-* 
+* Over reading week, an assignment was posted on the [Student Wiki](https://github.com/bcb420-2020/Student_Wiki/wiki#homework-assignment---due-february-25-2020) to perform enrichment analysis on a set of genes using the [g:Profiler](https://biit.cs.ut.ee/gprofiler/gost) program
+* So, I took the [given list of genes](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) and uploaded it to g:Profiler
+* On g:Profiler, I set the "significance threshold" option to Benjamini-Hochberg FDR, and left the threshold as 0.05
+* The only data sources I used for my run of g:Profiler were GO biological process, Reactome, and WikiPathways
+* There were 3 genes that mapped onto 2 different Ensembl IDs - as shown in class, I used the option to select the Ensembl IDs with the most GO annotations
+* g:Profiler then produced a set of enriched terms among the given list of genes, which I navigated to by going to the bottom of the page and clicking the "Detailed Results" tab
+* I used the information here to answer the given 6 homework questions below
 
 ## Answers to homework questions
+1. **What is the top term returned in each data source?**
+2. **How many genes are in each of the above genesets returned?**
+3. **How many genes from our query are found in the above genesets?**
+4. **Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
+5. **Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
+6. **Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?**
 
 
 ## Outlook
