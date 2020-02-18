@@ -16,13 +16,16 @@ Date completed: 17/02/2020
 * The only data sources I used for my run of g:Profiler were GO biological process, Reactome, and WikiPathways
 * There were 3 genes that mapped onto 2 different Ensembl IDs - as shown in class, I used the option to select the Ensembl IDs with the most GO annotations
 * g:Profiler then produced a set of enriched terms among the given list of genes, which I navigated to by going to the bottom of the page and clicking the "Detailed Results" tab
+* To get the number of genes within each category (overall and also within my queried list), I clicked on the double arrow in the "Detailed Results" tab and looked and the displayed count data
 * I used the information here to answer the given 6 homework questions below
 
 ## Answers to homework questions
 1. **What is the top term returned in each data source?**
    * Using Benjamini-Hochberg FDR with a cutoff value of 0.05, the top term for GO biological process is "immune response" (adjusted p-value of 5.878×10^-147), the top term for Reactome is "Immune System" (adjusted p-value of 2.436×10-76), and the top term for WikiPathways is "Allograft Rejection" (adjusted p-value of 7.960×10^-21).
 2. **How many genes are in each of the above genesets returned?**
+   * There are 2286 genes labelled as "immune response", 2146 genes labelled as "Immune System", and 88 genes labelled as "Allograft Rejection".
 3. **How many genes from our query are found in the above genesets?**
+   * These query contains 283 genes labelled as "immune response", 221 genes labelled as "Immune System", and 32 genes labelled as "Allograft Rejection". (this query contains 485 genes in total)
 4. **Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
 5. **Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
 6. **Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?**
