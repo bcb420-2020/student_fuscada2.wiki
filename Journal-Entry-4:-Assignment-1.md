@@ -42,4 +42,4 @@ Date completed: 03/02/2020
 
 
 ## Outlook
-
+Now that I have a cleaned, normalized dataset of gene expression values, I can start actually comparing gene expression values between my differnt experimental groups to see which genes are differentially expressed, which is the subject of Assignment 2. So, my next step is to complete Assignment 2 based on material presented in lecture.
