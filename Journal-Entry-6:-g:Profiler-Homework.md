@@ -25,9 +25,12 @@ Date completed: 17/02/2020
 2. **How many genes are in each of the above genesets returned?**
    * There are 2286 genes labelled as "immune response", 2146 genes labelled as "Immune System", and 88 genes labelled as "Allograft Rejection".
 3. **How many genes from our query are found in the above genesets?**
-   * These query contains 283 genes labelled as "immune response", 221 genes labelled as "Immune System", and 32 genes labelled as "Allograft Rejection". (this query contains 485 genes in total)
+   * This query contains 283 genes labelled as "immune response", 221 genes labelled as "Immune System", and 32 genes labelled as "Allograft Rejection" (the query contains 485 genes in total).
 4. **Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
+   * After limiting the returned genesets to those with 5-200 genes only, the results do indeed change. The top term for GO biological process is now "response to interferon-gamma" (adjusted p-value of 3.038×10^-35; 50 of the 196 genes with this label are in our query), the top term for Reactome is now "Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell" (adjusted p-value of 1.278×10^-28; 47 of the 181 genes with this label are in our query), and the top term for WikiPathways is still "Allograft Rejection" (same adjusted p-value and gene counts as before).
+   * Limiting the returned genesets based on size reduces the number of returned genesets - for example, without any size cutoff, there are 1360 significant GO BP genesets, but with the size cutoff there are only 882 significant GO BP genesets.
 5. **Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
+   * Since the most significant terms enriched among this geneset have to do with immune system responses (e.g. "Immune System", "immune response", "Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell"), I think the queried list of genes represents those from the **Immunoreactive** expression subtype.
 6. **Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?**
    * 
 
