@@ -20,9 +20,12 @@ Date completed: 03/03/2020
 interferon signaling to promote infection](https://www.pnas.org/content/116/35/17480)), the data they collected, and one of the main results they found.
 * I also included one of the figures from this paper to show some comparisons between gene expression datasets they did. This figure is in a directory called "Assignment_2_Figures", which I also uploaded to my GitHub repository.
 * To start my actual analyses, I filtered my A1 dataset (14,813 genes and 18 columns, with expression data normalized to log2-CPM using TMM) to only include the 6 replicates I want to examine - the 3 replicates for the uninfected cells that weren't treated with IFN-B, and the 3 replicates for the infected cells that weren't treated with IFN-B. I also made an MDS plot using these 6 gene expression columns to see if my replicates clustered based on experimental condition (which they did). 
-* I then applied labels to my 6 replicate names to denote their infection status and sequencing batch (since replicates from different experimental conditions were sequenced in the same batch for each of the 3 replicates), and then used these labels to build a gene expression model using ``
-
-
+* I then applied labels to my 6 replicate names to denote their infection status and sequencing batch (since replicates from different experimental conditions were sequenced in the same batch for each of the 3 replicates), and then used these labels to build a gene expression model using `model.matrix`. 
+* I had to make my replicate labels into factors using `factors` and manually specify the order as "Uninfected" first and "Infected" second, since otherwise the model would have the control condition as "Infected" and define upregulated and downregulated genes relative to the infected condition.
+* I used this model with my gene expression data to call differentially-expressed genes using limma, and then plotted the distribution of expression values and fold-changes as an MA plot.
+* I defined "significant" differentially-expressed genes as those with an adjusted p-value (using Benjamini-Hochberg correction) of at most 0.05, and that also had a log-fold change above 1 or below -1 (i.e. where gene expression at least doubled or halved between infected and uninfected cells). Without specifying this log-fold change filter, a pretty large proportion of my genes (~60%) are called as differentially-expressed, which might make it hard to detect overrepresented gene annotations.
+* I used these significant limma results to create a list of upregulated genes and a list of downregulated genes, which I combined to make a list of all differnetially-expressed genes (in either direction).
+* I used the ComplexHeatmap
 
 ## Conclusion
 * After calling differentially-expressed genes using limma, I found 2101 genes that were significantly overexpressed in infected cells, and 1445 significantly underexpressed genes, for a total of 3546 differentially-expressed genes.
