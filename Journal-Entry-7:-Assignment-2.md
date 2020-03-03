@@ -46,3 +46,4 @@ interferon signaling to promote infection](https://www.pnas.org/content/116/35/1
 
 
 ## Outlook
+Now that Assignment 2 is done, my next major goal is to complete Assignment 3, which will involve doing non-thresholded overrepresentation analysis using GSEA and visualizing some of my data using Cytoscape. In preparation for Assignment 3 (which hasn't been posted yet), there's some homework that was shown in [lecture](https://risserlin.github.io/BCB420-lectures-public/lecture8.html#5) that involves running GSEA on a posted dataset. So, my next task is to practice using GSEA and to complete this homework assignment.
