@@ -17,9 +17,9 @@ Date completed: 03/03/2020
 * As another way of making my code more readable, I added "message=FALSE, warning=FALSE, error=FALSE, results='hide'" to the code chunk that installs all of my R packages, so that I supress any startup messages that make the compiled notebook unreadable.
 * I also now have a "References" section at the end of my A2 notebook. To automatically fill in this references section, I made a new .bib file called "420_Assignment_2.bib". I put all of my references for both the papers I cited and the packages I used, in BibTeX format. To cite these references within my text, I just used the names I gave each reference within my .bib file preceded by an @. For example, to cite the paper I got my data from within the text, I just wrote "[@matta2019toxoplasma]", and this automatically gets replaced with "(Matta et al. 2019)" when I compile the notebook. I uploaded this .bib file to my GitHub repository.
 * As an introduction to my dataset and the paper I got it from, I added an introduction section to my notebook that went over this paper ([_Toxoplasma gondii_ effector TgIST blocks type I
-interferon signaling to promote infection](https://www.pnas.org/content/116/35/17480))
-
-* I put all of these g:Profiler figures into a directory called "Assignment_2_Figures", which I also uploaded to my GitHub repository.
+interferon signaling to promote infection](https://www.pnas.org/content/116/35/17480)), the data they collected, and one of the main results they found.
+* I also included one of the figures from this paper to show some comparisons between gene expression datasets they did. This figure is in a directory called "Assignment_2_Figures", which I also uploaded to my GitHub repository.
+* To start my actual analyses, I filtered my A1 dataset (14,813 genes and 18 columns, with expression data normalized to log2-CPM using TMM) to only include the 6 replicates I want to examine - the 3 replicates for the uninfected cells that weren't treated with IFN-B, and the 3 replicates for the infected cells that weren't treated with IFN-B. I also made an MDS plot using these 6 gene expression columns to see if my replicates clustered based on experimental condition (which they did). 
 
 
 ## Conclusion
