@@ -42,7 +42,7 @@ interferon signaling to promote infection](https://www.pnas.org/content/116/35/1
 * I was a bit surprised that no terms about the immune system or host defenses were enriched among these differentially-expressed genes, but this makes a bit of sense in the context of the Matt et al. (2019) paper that I got this gene expression data from. In this study, the authors found that _T. gondii_ can supress the expression of genes involved in host immune system signaling, so I think the lack of any immune system terms among my top gene annotations makes sense.
 * I looked around for papers 
 
-* I was able to compile my notebook successfully on my own laptop, and Ruth was able to compile it in Docker using the notebook code I posted on GitHub, so
+* I was able to compile my notebook successfully on my own laptop, and Ruth was able to compile it in Docker using the notebook code I posted on GitHub (including my corrected A1 notebook), so I'm pretty sure that the notebook I have on GitHub should compile correctly.
 
 
 ## Outlook
