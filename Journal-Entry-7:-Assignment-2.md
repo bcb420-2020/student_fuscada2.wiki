@@ -15,8 +15,11 @@ Date completed: 03/03/2020
 * I put all of my code for Assignment 2 into a new R notebook. To make this notebook more readable, I added a table of contents by adding "toc: true" and "toc_depth: 1" - this automatically makes a table of contents using all of the headings in my notebook. 
 * Since Assignment 2 requires an object made by the code from Assignment 1 (the dataframe of normalized gene expression values), the first part of my A2 notebook is a code chunk that calls my A1 notebook as a child ("r child='420_Assignment_1.Rmd'"). I included "include=FALSE, eval=TRUE" in this code chunk specification so that all of the code gets run, but none of the code or any of its output gets knit to HTML. All of the plain text gets knit to HTML as part of my A2 document, but I specified which parts were from A1 and not A2 by adding "(Assignment 1)" to the end of these headers.
 * As another way of making my code more readable, I added "message=FALSE, warning=FALSE, error=FALSE, results='hide'" to the code chunk that installs all of my R packages, so that I supress any startup messages that make the compiled notebook unreadable.
-* I also now have a "References" section at the end of my A2 notebook. To automatically fill in this references section, I made a new .bib file called "420_Assignment_2.bib". I put all of my references for both the papers I cited and the packages I used, in BibTeX format. To cite these references within my text, I just used the names I gave each reference within my .bib file preceded by an @. For example, to cite the paper I got my data from within the text, I just wrote "[@matta2019toxoplasma]", and this automatically gets replaced with "(Matta et al. 2019)" when I compile the notebook.
-* As an introduction to my 
+* I also now have a "References" section at the end of my A2 notebook. To automatically fill in this references section, I made a new .bib file called "420_Assignment_2.bib". I put all of my references for both the papers I cited and the packages I used, in BibTeX format. To cite these references within my text, I just used the names I gave each reference within my .bib file preceded by an @. For example, to cite the paper I got my data from within the text, I just wrote "[@matta2019toxoplasma]", and this automatically gets replaced with "(Matta et al. 2019)" when I compile the notebook. I uploaded this .bib file to my GitHub repository.
+* As an introduction to my dataset and the paper I got it from, I added an introduction section to my notebook that went over this paper ([_Toxoplasma gondii_ effector TgIST blocks type I
+interferon signaling to promote infection](https://www.pnas.org/content/116/35/17480))
+
+* I put all of these g:Profiler figures into a directory called "Assignment_2_Figures", which I also uploaded to my GitHub repository.
 
 
 ## Conclusion
@@ -25,7 +28,8 @@ Date completed: 03/03/2020
 * My 2101 significantly upregulated genes were most enriched for gene annotations involving DNA replication, DNA repair, and the cell cycle.
 * My 1445 significantly downregulated genes were most enriched for gene annotations involving cell adhesion, the extracellular matrix, and cytoskeletal organization.
 * Using all 3546 differentially-expressed genes at the same time with g:Profiler returned these same terms (DNA replication, cell cycle, cell adhesion, and cytoskeletal organization),
-* I was a bit surprised that no terms about the immune system or host defenses were enriched among these differentially-expressed genes, but this makes a bit of sense in the context of the Matt et al. (2019) paper that I got this gene expression data from. In this study, the authors found that _T. gondii_ 
+* I was a bit surprised that no terms about the immune system or host defenses were enriched among these differentially-expressed genes, but this makes a bit of sense in the context of the Matt et al. (2019) paper that I got this gene expression data from. In this study, the authors found that _T. gondii_ can supress the expression of genes involved in host immune system signaling, so I think the lack of any immune system terms among my top gene annotations makes sense.
+* I looked around for 
 
 
 
