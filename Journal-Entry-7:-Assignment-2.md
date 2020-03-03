@@ -23,7 +23,9 @@ Date completed: 03/03/2020
 * After calling differentially-expressed genes using limma, I found 2101 genes that were significantly overexpressed in infected cells, and 1445 significantly underexpressed genes, for a total of 3546 differentially-expressed genes.
 * On all of my heatmaps of gene expression data, the 3 replicates within each experimental condition very clearly clustered with each other (and not with replicates in the other condition), as expected based on my MA plots.
 * My 2101 significantly upregulated genes were most enriched for gene annotations involving DNA replication, DNA repair, and the cell cycle.
-* My 
+* My 1445 significantly downregulated genes were most enriched for gene annotations involving cell adhesion, the extracellular matrix, and cytoskeletal organization.
+* Using all 3546 differentially-expressed genes at the same time with g:Profiler returned these same terms (DNA replication, cell cycle, cell adhesion, and cytoskeletal organization),
+* I was a bit surprised that no terms about the immune system or host defenses were enriched among these differentially-expressed genes, but this makes a bit of sense in the context of the Matt et al. (2019) paper that I got this gene expression data from. In this study, the authors found that _T. gondii_ 
 
 
 
