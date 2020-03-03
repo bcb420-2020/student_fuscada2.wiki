@@ -16,9 +16,14 @@ Date completed: 03/03/2020
 * Since Assignment 2 requires an object made by the code from Assignment 1 (the dataframe of normalized gene expression values), the first part of my A2 notebook is a code chunk that calls my A1 notebook as a child ("r child='420_Assignment_1.Rmd'"). I included "include=FALSE, eval=TRUE" in this code chunk specification so that all of the code gets run, but none of the code or any of its output gets knit to HTML. All of the plain text gets knit to HTML as part of my A2 document, but I specified which parts were from A1 and not A2 by adding "(Assignment 1)" to the end of these headers.
 * As another way of making my code more readable, I added "message=FALSE, warning=FALSE, error=FALSE, results='hide'" to the code chunk that installs all of my R packages, so that I supress any startup messages that make the compiled notebook unreadable.
 * I also now have a "References" section at the end of my A2 notebook. To automatically fill in this references section, I made a new .bib file called "420_Assignment_2.bib". I put all of my references for both the papers I cited and the packages I used, in BibTeX format. To cite these references within my text, I just used the names I gave each reference within my .bib file preceded by an @. For example, to cite the paper I got my data from within the text, I just wrote "[@matta2019toxoplasma]", and this automatically gets replaced with "(Matta et al. 2019)" when I compile the notebook.
+* As an introduction to my 
 
 
 ## Conclusion
+* After calling differentially-expressed genes using limma, I found 2101 genes that were significantly overexpressed in infected cells, and 1445 significantly underexpressed genes, for a total of 3546 differentially-expressed genes.
+* On all of my heatmaps of gene expression data, the 3 replicates within each experimental condition very clearly clustered with each other (and not with replicates in the other condition), as expected based on my MA plots.
+* My 2101 significantly upregulated genes were most enriched for gene annotations involving DNA replication, DNA repair, and the cell cycle.
+* My 
 
 
 
