@@ -29,6 +29,7 @@ interferon signaling to promote infection](https://www.pnas.org/content/116/35/1
 * For my thresholded overrepresentation tests, I ran g:Profiler 3 times using its [website](https://biit.cs.ut.ee/gprofiler/gost). I did 1 run using just my upregulated genes, 1 run using just my downregulated genes, and 1 run using all of my differentially-expressed genes together. 
 * For all 3 of my g:Profiler runs, I set "Organism" to "Homo sapiens" and used a significance cutoff of 0.05 using Benjamini-Hochberg correction. I used 4 sets of annotations each time: GO biological process, KEGG, Reactome, and WikiPathways. For genes with mulitple Ensembl IDs, I used the ID that had the most GO annotations associated with it.
 * For the results from all 3 of my lists, I went to g:Profiler's output and took a screenshot of the 20 most significant terms from each of the 4 annotation datasets. I also saved the plot that g:Profiler makes of the distribution of significance values for all returned terms. I put all of these plots in my "Assignment_2_Figures" directory, and from there put them all in my notebook.
+* After finishing my R notebook, I tried checking to make sure that it compiled in the BCB420 Docker enviroment using the Docker command given on the Assignment 2 page (`docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A2_DanielFusca.Rmd',output_file='/home/rstudio/projects/A2_DanielFusca.html')" > processing_output_filename)`) but I couldn't get this code to work - I couldn't specify the path to my A2 directory correcting using the -v option since the 
 
 ## Conclusion
 * After calling differentially-expressed genes using limma, I found 2101 genes that were significantly overexpressed in infected cells, and 1445 significantly underexpressed genes, for a total of 3546 differentially-expressed genes.
@@ -38,8 +39,7 @@ interferon signaling to promote infection](https://www.pnas.org/content/116/35/1
 * My 1445 significantly downregulated genes were most enriched for gene annotations involving cell adhesion, the extracellular matrix, and cytoskeletal organization.
 * Using all 3546 differentially-expressed genes at the same time with g:Profiler returned these same terms (DNA replication, cell cycle, cell adhesion, and cytoskeletal organization),
 * I was a bit surprised that no terms about the immune system or host defenses were enriched among these differentially-expressed genes, but this makes a bit of sense in the context of the Matt et al. (2019) paper that I got this gene expression data from. In this study, the authors found that _T. gondii_ can supress the expression of genes involved in host immune system signaling, so I think the lack of any immune system terms among my top gene annotations makes sense.
-* I looked around for 
-
+* I looked around for papers 
 
 
 ## Outlook
