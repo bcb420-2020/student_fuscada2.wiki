@@ -20,7 +20,7 @@ Date completed: 03/03/2020
 interferon signaling to promote infection](https://www.pnas.org/content/116/35/17480)), the data they collected, and one of the main results they found.
 * I also included one of the figures from this paper to show some comparisons between gene expression datasets they did. This figure is in a directory called "Assignment_2_Figures", which I also uploaded to my GitHub repository.
 * To start my actual analyses, I filtered my A1 dataset (14,813 genes and 18 columns, with expression data normalized to log2-CPM using TMM) to only include the 6 replicates I want to examine - the 3 replicates for the uninfected cells that weren't treated with IFN-B, and the 3 replicates for the infected cells that weren't treated with IFN-B. I also made an MDS plot using these 6 gene expression columns to see if my replicates clustered based on experimental condition (which they did). 
-* I then used `model.matrix`
+* I then applied labels to my 6 replicate names to denote their infection status and sequencing batch (since replicates from different experimental conditions were sequenced in the same batch for each of the 3 replicates), and then used these labels to build a gene expression model using ``
 
 
 
