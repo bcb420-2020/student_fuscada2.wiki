@@ -28,6 +28,7 @@ interferon signaling to promote infection](https://www.pnas.org/content/116/35/1
 * I used the ComplexHeatmap to make heatmaps of the gene expression values for these 3 lists of differentially-expressed genes, using my log-CPM normalized expression values from Assignment 1.
 * For my thresholded overrepresentation tests, I ran g:Profiler 3 times using its [website](https://biit.cs.ut.ee/gprofiler/gost). I did 1 run using just my upregulated genes, 1 run using just my downregulated genes, and 1 run using all of my differentially-expressed genes together. 
 * For all 3 of my g:Profiler runs, I set "Organism" to "Homo sapiens" and used a significance cutoff of 0.05 using Benjamini-Hochberg correction. I used 4 sets of annotations each time: GO biological process, KEGG, Reactome, and WikiPathways. For genes with mulitple Ensembl IDs, I used the ID that had the most GO annotations associated with it.
+* For the results from all 3 of my lists, I went to g:Profiler's output and took a screenshot of the 20 most significant terms from each of the 4 annotation datasets. I also saved the plot that g:Profiler makes of the distribution of significance values for all returned terms. I put all of these plots in my "Assignment_2_Figures" directory, and from there put them all in my notebook.
 
 ## Conclusion
 * After calling differentially-expressed genes using limma, I found 2101 genes that were significantly overexpressed in infected cells, and 1445 significantly underexpressed genes, for a total of 3546 differentially-expressed genes.
