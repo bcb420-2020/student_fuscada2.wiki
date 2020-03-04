@@ -37,7 +37,7 @@ interferon signaling to promote infection](https://www.pnas.org/content/116/35/1
 * My HTML rendered R notebook can be viewed [here](https://bcb420-2020.github.io/student_fuscada2/A2_DanielFusca.html), and the code for my R notebook can be viewed [here](https://github.com/bcb420-2020/student_fuscada2/blob/master/A2_DanielFusca.Rmd).
 * After calling differentially-expressed genes using limma, I found 2101 genes that were significantly overexpressed in infected cells, and 1445 significantly underexpressed genes, for a total of 3546 differentially-expressed genes.
 * On all of my heatmaps of gene expression data, the 3 replicates within each experimental condition very clearly clustered with each other (and not with replicates in the other condition), as expected based on my MA plots.
-* The heatmaps I made with ComplexHeatmap showed that the genes I called "upregulated" indeed had higher expression in infected cells, and the genes I called "downregulated" indeed had lower expression in my infected cells.
+* The heatmaps I made with ComplexHeatmap showed that the genes I called "upregulated" indeed had higher expression in infected cells, and the genes I called "downregulated" indeed had lower expression in infected cells.
 * My 2101 significantly upregulated genes were most enriched for gene annotations involving DNA replication, DNA repair, and the cell cycle.
 * My 1445 significantly downregulated genes were most enriched for gene annotations involving cell adhesion, the extracellular matrix, and cytoskeletal organization.
 * Using all 3546 differentially-expressed genes at the same time with g:Profiler returned these same terms (DNA replication, cell cycle, cell adhesion, and cytoskeletal organization),
