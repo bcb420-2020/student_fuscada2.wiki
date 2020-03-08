@@ -19,8 +19,12 @@ Date completed: 07/03/2020
 * After GSEA finished running, I went to the directory where the output was stored and opened the "index.html" file. From here, I looked at the enrichment results for both the positive end of the list (mesenchymal genes) and the negative end of the list (immunoreactive genes), by clicking on the "Detailed enrichment results in html format" link under the "Enrichment in phenotype" headings. From each of these results files, I clicked on the "Details ..." link for the gene at the top of each list, which lead to pages with more information about that geneset.
 
 ## Answers to homework questions
-
-
+1. **Explain the reasons for using each of the above parameters.**
+   * The ranked mesenchymal-immunoreactive file is the input data for GSEA - using this ranked list, GSEA attempts to find genesets that are enriched at either end of the list. 
+   * The Bader lab list is the list of genesets that GSEA uses to detect significantly-enriched genesets among the ranked list. For each set of genes on this list, GSEA calculates an enrichment score and a corrected significance value (for both the positive and the negative end of the list), which allows me to detect the most significant genesets at either end. We use the GO BP and pathway genesets because these give us the best idea of the overall biological processes that may be significant, rather than specific details like biochemical function or cellular localization. IEA annotations are excluded since these are determined electronically and not curated manually, so we are less confident in these annotations compared to other GO annotations.
+   * We limit the size of the geneset to a maximum of 200 (a minimum of 15 is the default for GSEA) in order to exclude really general processes or pathways that contain a very large number of genes, since these genesets can be so broad that they're not very informative. Also, limiting the number of genesets that GSEA uses speeds up the runtime so that it finishes faster.
+   * Geneset permutation is used in order to calculate significance values for the enrichment scores of each geneset. By performing geneset permutation (in this case, 1000 times for each geneset), GSEA creates a null distribution of enrichment scores. By comparing the observed enrichment score to this null distribution, GSEA can calculate how significant the observed enrichment score is.
+ 
 ## Outlook
 
 
