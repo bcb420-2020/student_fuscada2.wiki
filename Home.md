@@ -10,6 +10,7 @@
 
 
 ## Journal Entries
+* [Journal Entry 8: GSEA Homework](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-8:-GSEA-Homework)
 * [Journal Entry 7: Assignment 2](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-7:-Assignment-2)
 * [Journal Entry 6: g:Profiler Homework](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-6:-g:Profiler-Homework)
 * [Journal Entry 5: OrthoDB](https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-5:-OrthoDB)
