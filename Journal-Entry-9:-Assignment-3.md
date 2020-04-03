@@ -27,7 +27,7 @@ Date completed: 02/04/2020
 * I double-checked that the top 10 and bottom 10 genes in my ranked gene list match the 10 most significantly upregulated and 10 most significantly downregulated genes I manually extracted in Assignment 2. They do match, so I'm pretty confident that I made the ranked list correctly.
 * Using GSEA, I found 589 genesets that were enriched for upregulated genes at an FDR <= 0.05, and 246 genesets enriched for downregulated genes at an FDR <= 0.05. The 20 upregulated genesets with the highest positive Normalized Enrichment Score (NES) included many genesets related to DNA replication and the cell cycle. The 20 downregulated genesets with the lowest negative NES included many genesets related to vesicle transport and the cytoskeleton.
 * Loading my GSEA results into Cytoscape created a network with 830 nodes and 7272 edges. 586 nodes had a positive NES, and 244 had a negative NES.
-* My cleaned, clustered, and annotated network of genesets is shown below:
+* My cleaned, clustered, and annotated network of genesets is shown below, and can be found [here](https://github.com/bcb420-2020/student_fuscada2/blob/master/Assignment_3_Figures/cleaned_annotated_network.png):
 ![](https://github.com/bcb420-2020/student_fuscada2/blob/master/Assignment_3_Figures/cleaned_annotated_network.png)
 
 * In general, the major upregulated themes I detected (DNA replication, DNA repair, and the cell cycle) are similar to the upregulated themes from Assignment 2, but the major downregulated themes here (vesicle transport and organization, and the cytoskeleton) are fairly different from what I saw in Assignment 2 (in A2, the dominant downregulated themes involved cell adhesion, the extracellular matrix, and the cytoskeleton).
