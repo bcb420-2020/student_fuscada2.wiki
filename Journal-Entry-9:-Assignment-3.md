@@ -21,3 +21,5 @@ Date completed: 02/04/2020
 
 ## Conclusion
 * My HTML rendered R notebook can be viewed [here](https://bcb420-2020.github.io/student_fuscada2/A3_DanielFusca.html), and the code for my R notebook can be viewed [here](https://github.com/bcb420-2020/student_fuscada2/blob/master/A3_DanielFusca.Rmd).
+* I double-checked that the top 10 and bottom 10 genes in my ranked gene list match the 10 most significantly upregulated and 10 most significantly downregulated genes I manually extracted in Assignment 2. They do match, so I'm pretty confident that I made the ranked list correctly.
+* Using GSEA, I found 589 genesets that were enriched for upregulated genes at an FDR <= 0.05, and 246 genesets enriched for downregulated genes at an FDR <= 0.05. The 20 upregulated genesets with the highest positive Normalized Enrichment Score (NES) included many genesets related to DNA replication and the cell cycle. The 20 downregulated genesets with the lowest negative NES included many genesets related to vesicle transport and the cytoskeleton.
