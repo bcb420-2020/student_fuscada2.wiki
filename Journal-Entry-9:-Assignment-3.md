@@ -30,3 +30,5 @@ Date completed: 02/04/2020
 
 * In general, the major upregulated themes I detected (DNA replication, DNA repair, and the cell cycle) are similar to the upregulated themes from Assignment 2, but the major downregulated themes here (vesicle transport and organization, and the cytoskeleton) are fairly different from what I saw in Assignment 2 (in A2, the dominant downregulated themes involved cell adhesion, the extracellular matrix, and the cytoskeleton).
 * Unlike Assignment 2, I did find that a couple of clusters of immune system-related genesets that were upregulated (ones involving lymphocytes and interleukin signalling). I don't think this contradicts the findings from the original paper where I got my data from (that *T. gondii* suppresses the upregulation of host immune system signalling), since that study was focused on interferon signalling pathways, which I'm pretty sure aren't upregulated in the data here.
+
+## Outlook
