@@ -46,3 +46,4 @@ Date completed: 02/04/2020
 * Almost all of the genes in this DNA replication pathway are significantly upregulated in cells infected with *T. gondii*. The strongest upregulation is seen at the beginning of the pathway, during the formation of the pre-replicative complex. 
 
 ## Outlook
+This is the final assignment for the course, so there's not much left to do other than to look over all of my journal entries to make sure that I'm not missing anything that's going to be graded.
